@@ -1,0 +1,5 @@
+
+Flask
+chromadb
+python-dotenv
+google-genai
