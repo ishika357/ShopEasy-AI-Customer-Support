@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>ShopEasy AI</title>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">ShopEasy</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#track-order">Track Order</a>
+        <a href="#returns">Returns</a>
+        <a href="#support">Support</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tagline">YOUR SMART SHOPPING ASSISTANT</p>
+
+            <h2>Hello! I'm ShopEasy AI. How can I help you today?</h2>
+
+            <p class="hero-description">
+                Get instant help with your orders,
+                returns, refunds and shopping questions.
+                Your smart shopping assistant is always ready.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-btn" id="startChatBtn">
+                    Start Chatting
+                </button>
+
+                <button class="secondary-btn"
+                    onclick="document.getElementById('track-order').scrollIntoView({behavior:'smooth'})">
+                    Track My Order
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Chat Window -->
+<div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+        <h3>ShopEasy AI Support</h3>
+        <button id="closeChatBtn">×</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+        <div class="bot-message">
+            Hello! I'm ShopEasy AI. How can I help you today?
+        </div>
+    </div>
+
+    <div class="chat-input-area">
+        <input type="text" id="userMessage"
+            placeholder="Type your message...">
+        <button id="sendMessageBtn">Send</button>
+    </div>
+</div>
+
+<!-- Order Tracking Section -->
+<section class="tracking-section" id="track-order">
+    <h2>Track Your Order</h2>
+    <p>Enter your Order ID to check your delivery status.</p>
+
+    <div class="tracking-form">
+        <input
+            type="text"
+            id="orderIdInput"
+            placeholder="Enter Order ID (e.g. SE1001)"
+        >
+
+        <button id="trackOrderBtn">Track Order</button>
+    </div>
+
+    <div id="orderResult"></div>
+</section>
+
+<!-- Return Request Section -->
+<section class="return-section" id="returns">
+    <h2>Request a Return</h2>
+    <p>Submit a return request for your delivered order.</p>
+
+    <div class="return-form">
+        <input
+            type="text"
+            id="returnOrderId"
+            placeholder="Enter your Order ID"
+        >
+
+        <textarea
+            id="returnReason"
+            placeholder="Why do you want to return this product?"
+        ></textarea>
+
+        <button id="submitReturnBtn">Submit Return</button>
+    </div>
+
+    <div id="returnResult"></div>
+</section>
+
+<!-- Cancellation Request Section -->
+<section class="cancel-section" id="cancel-order">
+    <h2>Cancel an Order</h2>
+    <p>Request cancellation for an order that is still processing.</p>
+
+    <div class="cancel-form">
+        <input
+            type="text"
+            id="cancelOrderId"
+            placeholder="Enter your Order ID"
+        >
+
+        <textarea
+            id="cancelReason"
+            placeholder="Why do you want to cancel this order?"
+        ></textarea>
+
+        <button id="submitCancelBtn">
+            Submit Cancellation
+        </button>
+    </div>
+
+    <div id="cancelResult"></div>
+</section>
+<!-- Support Ticket Section -->
+<section class="ticket-section" id="support-ticket">
+    <h2>Contact Customer Support</h2>
+    <p>Having a problem? Submit a support ticket.</p>
+
+    <div class="ticket-form">
+        <input
+            type="text"
+            id="ticketName"
+            placeholder="Your Name"
+        >
+
+        <input
+            type="email"
+            id="ticketEmail"
+            placeholder="Your Email"
+        >
+
+        <input
+            type="text"
+            id="ticketSubject"
+            placeholder="Subject"
+        >
+
+        <textarea
+            id="ticketDescription"
+            placeholder="Describe your problem..."
+        ></textarea>
+
+        <button id="submitTicketBtn">
+            Submit Support Ticket
+        </button>
+    </div>
+
+    <div id="ticketResult"></div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="support">
+    <h2>How Can We Help You?</h2>
+
+    <p class="services-description">
+        Everything you need for a smoother shopping experience.
+    </p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="service-icon">📦</div>
+            <h3>Track Your Order</h3>
+            <p>Check your order status and estimated delivery date.</p>
+            <a href="#track-order">Explore →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔄</div>
+            <h3>Returns & Refunds</h3>
+            <p>Get help with product returns and refund requests.</p>
+            <a href="#returns">Explore →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎧</div>
+            <h3>Customer Support</h3>
+            <p>Get assistance with your shopping questions.</p>
+            <a href="#chatWindow">Explore →</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ShopEasy. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

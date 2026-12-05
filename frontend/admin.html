@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <h1>ShopEasy Admin</h1>
+        <p>Customer Support Management Dashboard</p>
+    </header>
+
+    <main class="admin-container">
+
+        <section class="admin-stats">
+            <div class="stat-card">
+                <h3>Total Tickets</h3>
+                <p id="totalTickets">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Open</h3>
+                <p id="openTickets">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>In Progress</h3>
+                <p id="progressTickets">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <p id="resolvedTickets">0</p>
+            </div>
+        </section>
+
+        <section class="admin-tickets">
+            <h2>Customer Support Tickets</h2>
+
+            <button id="refreshTicketsBtn">Refresh Tickets</button>
+
+            <div id="adminTicketList">
+                Loading tickets...
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

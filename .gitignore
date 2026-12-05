@@ -1,0 +1,30 @@
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local databases
+shopeasy.db
+shopeasy.db.backup
+shopeasy.db.invalid.txt
+
+# ChromaDB local storage
+shopeasy_db/
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archived development files
+archive/

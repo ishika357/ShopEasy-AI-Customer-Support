@@ -1,0 +1,768 @@
+
+/* General page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f5;
+    color: #222222;
+}
+
+/* Website header */
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main content */
+main {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Main heading */
+h2 {
+    font-size: 42px;
+    color: #163d32;
+}
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Button */
+button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #146b46;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #163d32;
+    color: white;
+}
+
+
+/* Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 40px;
+    background-color: #163d32;
+}
+
+/* ShopEasy logo */
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Navigation links */
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #f5b942;
+}
+
+
+/* Mobile responsive design */
+
+@media (max-width: 500px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #20865b;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-description {
+    color: #666666;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-btn {
+    background-color: #20865b;
+    color: white;
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #163d32;
+    border: 2px solid #163d32;
+}
+
+.hero-buttons button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons button {
+        width: 100%;
+        max-width: 280px;
+    }
+
+}
+
+/* Services Section */
+
+.services {
+    padding: 70px 40px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.services h2 {
+    font-size: 32px;
+    color: #163d32;
+}
+
+.services-description {
+    color: #777777;
+    margin-bottom: 40px;
+}
+
+/* Card container */
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Individual cards */
+
+.service-card {
+    background-color: #f5f7f5;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    transition: transform 0.3s;
+}
+
+.service-icon {
+    font-size: 40px;
+}
+
+.service-card h3 {
+    color: #163d32;
+}
+
+.service-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.service-card a {
+    color: #20865b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect */
+
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+@media (max-width: 768px) {
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        padding: 50px 20px;
+    }
+
+}
+
+
+.chat-window {
+    display: none;
+    flex-direction: column;
+    width: 350px;
+    height: 450px;
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.chat-header {
+    background: #163d32;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.chat-header h3 {
+    margin: 0;
+}
+
+.chat-header button {
+    background: transparent;
+    color: white;
+    font-size: 25px;
+}
+
+.chat-messages {
+    flex: 1;
+    min-height: 0;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.bot-message {
+    background: #e8f3ec;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    max-width: 85%;
+}
+
+.user-message {
+    background: #20865b;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px 0 10px auto;
+    max-width: 85%;
+    width: fit-content;
+    overflow-wrap: anywhere;
+}
+
+.chat-input-area {
+    display: flex;
+    flex-shrink: 0;
+    padding: 12px;
+    gap: 8px;
+    border-top: 1px solid #eeeeee;
+    background: white;
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.chat-input-area button {
+    background: #20865b;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.tracking-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f4f8f5;
+}
+
+.tracking-section h2 {
+    color: #163d32;
+    margin-bottom: 10px;
+}
+
+.tracking-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px auto;
+    max-width: 500px;
+}
+
+.tracking-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.tracking-form button {
+    background: #20865b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#orderResult {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .tracking-form {
+        flex-direction: column;
+    }
+}
+/* Return and Cancellation Sections */
+.return-section,
+.cancel-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f4f8f5;
+}
+
+.return-section h2,
+.cancel-section h2 {
+    color: #163d32;
+    margin-bottom: 10px;
+}
+
+.return-form,
+.cancel-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+.return-form input,
+.return-form textarea,
+.cancel-form input,
+.cancel-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.return-form textarea,
+.cancel-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.return-form button,
+.cancel-form button {
+    background: #20865b;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.return-form button:hover,
+.cancel-form button:hover {
+    background: #163d32;
+}
+
+#returnResult,
+#cancelResult {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+/* Support Ticket Section */
+.ticket-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #ffffff;
+}
+
+.ticket-section h2 {
+    color: #163d32;
+    margin-bottom: 10px;
+}
+
+.ticket-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+.ticket-form input,
+.ticket-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.ticket-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.ticket-form button {
+    background: #20865b;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.ticket-form button:hover {
+    background: #163d32;
+}
+
+#ticketResult {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #f4f8f5;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+  
+
+/* ADMIN DASHBOARD */
+
+.admin-header {
+    background: #163d32;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.admin-header h1 {
+    margin-bottom: 8px;
+}
+
+.admin-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: #f4f8f5;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e1e9e3;
+}
+
+.stat-card h3 {
+    color: #163d32;
+    font-size: 16px;
+}
+
+.stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #20865b;
+    margin: 12px 0 0;
+}
+
+.admin-tickets h2 {
+    color: #163d32;
+    margin-bottom: 20px;
+}
+
+#refreshTicketsBtn,
+.admin-ticket-card button {
+    background: #20865b;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#refreshTicketsBtn:hover,
+.admin-ticket-card button:hover {
+    background: #163d32;
+}
+
+.admin-ticket-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 18px 0;
+    overflow-wrap: anywhere;
+}
+
+.admin-ticket-card h3 {
+    color: #20865b;
+}
+
+.admin-ticket-card p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.admin-ticket-card label {
+    display: block;
+    margin: 18px 0 12px;
+    font-weight: bold;
+}
+
+.admin-ticket-card select {
+    padding: 10px;
+    margin-left: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.admin-ticket-card button {
+    margin-bottom: 0;
+}
+
+.ticket-update-message {
+    color: #20865b;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.support-chat-button {
+    background: #20865b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.support-chat-button:hover {
+    background: #163d32;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE IMPROVEMENTS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+input,
+textarea,
+select {
+    max-width: 100%;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    max-width: 100%;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+/* Tablet and mobile screens */
+@media (max-width: 768px) {
+
+    .admin-container {
+        width: 100%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .admin-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 15px 10px;
+    }
+
+    .admin-ticket-card {
+        padding: 15px;
+    }
+
+    .admin-ticket-card select {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .admin-ticket-card button,
+    #refreshTicketsBtn {
+        width: 100%;
+    }
+
+    input,
+    textarea,
+    select {
+        width: 100%;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-header {
+        padding: 22px 12px;
+    }
+
+    .admin-container {
+        padding: 12px;
+    }
+
+    .admin-ticket-card {
+        padding: 12px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
